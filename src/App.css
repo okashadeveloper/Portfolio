@@ -1,0 +1,35 @@
+/* Smooth page transitions */
+main {
+  transition: all 0.5s ease;
+}
+
+/* Buttons hover extra */
+.hero-btn.primary:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.hero-btn.secondary:hover {
+  background-color: #007BFF;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Section title underline */
+.section-title {
+  font-size: 2.5rem;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 2rem;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  width: 50%;
+  height: 4px;
+  background-color: #007BFF;
+  left: 0;
+  bottom: -10px;
+  border-radius: 2px;
+}
