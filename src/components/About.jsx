@@ -49,9 +49,6 @@ const About1 = () => {
   );
 };
 
-import { useEffect, useRef } from "react";
-import { aboutAnimation } from "../animations/aboutAnimation";
-
 const About2 = () => {
   const aboutRef = useRef(null);
 

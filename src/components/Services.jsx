@@ -55,8 +55,6 @@ const Services1 = () => {
   );
 };
 
-import { useEffect, useRef } from "react";
-import { servicesAnimation } from "../animations/servicesAnimation";
 
 const Services2 = () => {
   const servicesRef = useRef(null);

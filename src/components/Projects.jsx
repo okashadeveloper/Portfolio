@@ -65,8 +65,7 @@ const Projects1 = () => {
   );
 };
 
-import { useEffect, useRef } from "react";
-import { projectsAnimation } from "../animations/projectsAnimation";
+
 
 const Projects2 = () => {
   const projectsRef = useRef(null);
